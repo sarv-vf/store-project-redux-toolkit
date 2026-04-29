@@ -62,7 +62,7 @@ export {
   filterProducts,
   createQueryObject,
   getInitialQuery,
-  sumQuantity,
   sumPrice,
+  sumQuantity,
   productQuantity,
 };
