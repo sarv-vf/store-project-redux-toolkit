@@ -5,7 +5,12 @@ import { TbShoppingBagCheck } from "react-icons/tb";
 import { MdDeleteOutline } from "react-icons/md";
 
 import { productQuantity, shortenText } from "../helper/helper";
-import { addItem, decrease, increase, removeItem } from "../features/cart/cartSlice";
+import {
+  addItem,
+  decrease,
+  increase,
+  removeItem,
+} from "../features/cart/cartSlice";
 
 import styles from "./Card.module.css";
 
@@ -16,7 +21,6 @@ function Card({ data }) {
   const dispatch = useDispatch();
 
   const quantity = productQuantity(state, id);
-
 
   return (
     <div className={styles.card}>
