@@ -5,13 +5,11 @@ import ProductsPage from "./pages/ProductsPage";
 import DetailsPage from "./pages/DetailsPage";
 import CheckoutPage from "./pages/CheckoutPage";
 import PageNotFound from "./pages/404";
-import ProductsProvider from "./context/ProductContext";
-import CartProvider from "./context/CartContext";
+
 
 function App() {
   return (
-    <CartProvider>
-      <ProductsProvider>
+ 
         <Layout>
           <Routes>
             <Route index element={<Navigate to="/products" replace />} />
@@ -21,8 +19,7 @@ function App() {
             <Route path="/*" element={<PageNotFound />} />
           </Routes>
         </Layout>
-      </ProductsProvider>
-    </CartProvider>
+    
   );
 }
 
